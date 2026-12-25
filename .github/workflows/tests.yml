@@ -69,5 +69,5 @@ jobs:
           python-version: "3.14"
       - name: Hooks match samebytes
         run: |
-          python -m pip install "samebytes @ git+https://github.com/loggger101/samebytes@v0.5.0"
+          python -m pip install "samebytes @ git+https://github.com/loggger101/samebytes@v0.6.0"
           python -m samebytes hooks check .
